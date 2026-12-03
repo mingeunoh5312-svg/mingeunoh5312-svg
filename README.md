@@ -1,85 +1,114 @@
 <div align="center">
 
-# 👋 Hi, I'm mingeun oh
+# 오민근 · Backend Developer
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&center=true&vCenter=true&width=520&color=7AA2F7&lines=Fullstack+Junior+Developer;Spring+Boot+%26+Vue.js;Always+learning%2C+always+building)](https://github.com/mingeunoh5312-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&center=true&vCenter=true&width=560&color=7AA2F7&lines=Backend+Developer;Java+%C2%B7+Spring+Boot+%C2%B7+JPA;Reproduce.+Measure.+Fix.)](https://github.com/mingeunoh5312-svg)
 
-**배우고 성장하는 풀스택 주니어 개발자**
-공공데이터를 활용한 서비스와, 백엔드부터 화면까지 직접 만들어보는 걸 좋아합니다.
+**재현하고, 숫자로 확인한 뒤에 고치는 백엔드 개발자**
+
+SSAFY 15기에서 세 번의 팀 프로젝트 백엔드를 맡아 우수상과 반 1등을 받았습니다.
 
 </div>
 
 ---
 
-### 🧑‍💻 About Me
+### About
 
-- 🌱 **웹 풀스택**을 공부하고 있어요 — Spring Boot 백엔드부터 Vue 프런트까지 직접 구현합니다.
-- 🎬 최근엔 **영화·창작 산업 플랫폼 [Slate](https://github.com/mingeunoh5312-svg/PJT_SLATE)** 를 만들며 KOBIS 공공데이터 검증, JWT 인증, AI 추천, 크롤러까지 다뤄봤어요.
-- 📚 새로운 기술을 배우고, 배운 걸 정리해 기록으로 남기는 걸 좋아합니다.
-- 🎯 목표: 튼튼한 기본기를 갖춘, 문제를 끝까지 파고드는 개발자.
+- 돌아간다고 넘어가지 않습니다. 틀린 곳을 **재현**하고, **숫자로 확인**한 뒤에 고칩니다.
+- 동시성, 대기열, 정산처럼 **조용히 틀리는 문제**를 테스트로 드러내는 일을 좋아합니다.
+- 찾은 문제는 담당자가 바로 고칠 수 있게 **근거와 함께 문서로** 전달합니다.
+- 개발 전에는 4년 넘게 학생들을 가르쳤습니다. 상대의 속도에 맞춰 설명합니다.
 
-### 🎓 Education & Activities
+### Projects
 
-- **SSAFY (삼성 청년 SW 아카데미) 15기** — 백엔드·프런트 전반의 웹 풀스택 교육 과정 수료 <!-- 기간/세부는 자유롭게 수정 -->
-- **팀 단위 프로젝트 다수 진행** — 기획부터 구현·배포·발표까지 전 과정 경험
-- Git 브랜치 전략·Merge Request 기반 **협업 워크플로우** 실전 적용
+| 프로젝트 | 한 줄 소개 | 역할 | 성과 |
+|---|---|---|---|
+| **preface** | 휴대폰 영상으로 내 3D 얼굴을 만들어 바꿔 보는 성형 시뮬레이션 웹 서비스 | Backend · 촬영 화면 · 발표 | 자율 프로젝트 반 1등 · 전시 발표회 발표 부문 2등 |
+| **불러요** | 공동 공연의 팀별 수익을 정해 둔 규칙대로 자동 정산하는 티켓 서비스 | Backend · Blockchain | 데모데이 라이브 시연 |
+| **도담** | 아이의 그림과 대화로 보호자에게 관찰 리포트를 주는 앱 | 팀장 · Backend | SSAFY 팀 프로젝트 우수상 |
+| [**Slate**](https://github.com/mingeunoh5312-svg/PJT_SLATE) | 영화·창작 종사자를 위한 포트폴리오·팀 매칭·공모전 플랫폼 | 기획 · Backend | 1학기 최종 프로젝트 |
 
-### 🛠 Tech Stack
+<sub>팀 프로젝트 저장소는 비공개입니다.</sub>
+
+#### preface <sub>2026.10 ~ 2026.11 · 7명</sub>
+
+- **3D 작업 대기열**: 접수, Redis 대기열, GPU 워커용 작업 배정·결과 보고 API. 끊긴 작업을 회수해 **부하 실험 378건에서 중복·유실 0건**
+- **영상 업로드**: S3 직접 업로드와 조각 업로드. 끊긴 조각만 다시 보내 **끊김 시 250MB 167.0초 → 115.4초**
+- **촬영 화면**: 거리·각도 실시간 검사와 음성 안내. **시험 촬영 3/7단계 → 7/7단계 완주**
+- `Java 25` `Spring Boot 4` `MySQL` `Redis` `Amazon S3` `Next.js` `TypeScript` `MediaPipe` `k6` `Testcontainers`
+
+#### 불러요 <sub>2026.08 ~ 2026.09 · 5명</sub>
+
+- **정산 확정 반영**: 잠금 순서를 통일해 deadlock 해소. **동시 반영 실패 회당 N−1건 → 0건**
+- **결제·환불 후속 처리**: 체인 작업 실패·만료 때 상태 정리. **남아 있던 상태 30/30 → 0/30**
+- **좌석 재고**: 재고 선점 결함을 Lua 스크립트로 수정. **영구 매진 30/30 → 0/30**
+- **정산 스마트 컨트랙트**: 분배 규칙과 정산 확정 로직, 테스트
+- `Java` `Spring Boot 3.5` `JPA` `MySQL` `Redis (Lua)` `Solidity` `Hardhat` `Kaia`
+
+#### 도담 <sub>2026.07 ~ 2026.08 · 6명</sub>
+
+- **알림**: FCM 푸시 발송, 기기 토큰 암호화. 사라지던 알림을 수정해 **저장 0/200 → 200/200**
+- **리포트**: 실기기 검증으로 생성 장애 수정. **완료 0/20 → 20/20**
+- **보호자 계정**: 잠기지 않던 PIN 수정. **허용 오답 9,999회 → 25회**
+- **통합 테스트 84개 추가**, 찾은 결함 9건을 담당자별 문서로 전달
+- `Java 21` `Spring Boot 3.5` `JPA` `MySQL` `Redis` `FastAPI` `JUnit 5` `Testcontainers`
+
+### Side Projects
+
+| 프로젝트 | 설명 | Stack |
+|---|---|---|
+| **Agent Dashboard** | 여러 AI 코딩 에이전트가 지금 무엇을 하는지 실시간으로 보는 로컬 현황판. 테스트 270개 | Python (표준 라이브러리) · Vanilla JS |
+| **Jira 챗봇** | 메신저에서 말로 Jira 이슈를 조회·수정·생성하는 팀 공용 봇 | Cloudflare Workers · TypeScript · Gemini function calling |
+
+### Tech Stack
 
 **Backend**
 
 ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
-![MyBatis](https://img.shields.io/badge/MyBatis-DC382D?style=flat-square)
+![JPA](https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
-**Frontend**
+**Test**
 
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![JUnit 5](https://img.shields.io/badge/JUnit%205-25A162?style=flat-square&logo=junit5&logoColor=white)
+![Testcontainers](https://img.shields.io/badge/Testcontainers-17A6B2?style=flat-square)
+![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white)
 
-**Tools**
+**Frontend · Blockchain**
 
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
+
+**Infra · Tools**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Amazon S3](https://img.shields.io/badge/Amazon%20S3-569A31?style=flat-square&logo=amazons3&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
 
-### 📌 Featured Project
+**AI**
 
-| Project | 설명 | Stack |
-|---|---|---|
-| [**Slate**](https://github.com/mingeunoh5312-svg/PJT_SLATE) | 영화·창작 산업 종사자를 위한 포트폴리오·팀 매칭·공모전 플랫폼. KOBIS 크레딧 검증, AI 촬영지 추천, 공모전 크롤러 구현. | Spring Boot 4 · Vue 3 · MySQL 8 |
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square)
+![Codex](https://img.shields.io/badge/Codex-000000?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-4B5563?style=flat-square)
+![Gemini](https://img.shields.io/badge/Gemini%20function%20calling-4285F4?style=flat-square)
 
-### 🤝 Collaboration & Soft Skills
+### Awards · Certificates
 
-- 🗂 **기록하는 개발** — 작업 로그·문서를 남겨 다음 사람(과 미래의 나)이 이어받기 쉽게 합니다.
-- 🔍 **끝까지 파는 디버깅** — 에러 로그·재현 조건을 좁혀 근본 원인을 찾는 걸 좋아합니다.
-- 💬 **팀 커뮤니케이션** — 이슈 단위로 나누고, 리뷰를 주고받으며 함께 개선합니다.
-<!-- 위 3줄은 본인 경험에 맞게 자유롭게 다듬으세요 -->
+| 구분 | 내용 |
+|---|---|
+| 2026.11 | SSAFY 자율 프로젝트 대전 2반 1등 · 전시 발표회 발표 부문 2등 (preface) |
+| 2026.08 | SSAFY 웹·모바일 팀 프로젝트 우수상 (도담) |
+| 2026.06 | SSAFY 1학기 성적 우수상 |
+| 자격 | 정보처리기사 · SQLD · ADsP · SW 역량테스트 A형 |
+| 어학 | TOEIC 925 · TOEIC Speaking AM |
 
-### 🎯 Career Goal
-
-> 화려한 기술보다 **왜 이렇게 만들었는지 설명할 수 있는** 개발자가 되고 싶습니다.
-> 기본기(CS·DB·네트워크)를 탄탄히 다지고, 사용자의 문제를 실제로 해결하는 서비스를 만드는 것이 목표입니다.
-<!-- 본인 문장으로 바꾸면 더 좋아요 -->
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-![mingeun's GitHub stats](https://github-readme-stats.vercel.app/api?username=mingeunoh5312-svg&show_icons=true&hide_border=true&count_private=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mingeunoh5312-svg&layout=compact&hide_border=true&theme=tokyonight)
-
-</div>
-
-### 📫 Contact
+### Contact
 
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mingeunoh5312@gmail.com)
 [![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)](https://www.notion.so/SSAFY-15-2e54ceb880c58030944dc47f292eba79)
-
-<div align="center">
-<sub>🌱 아직 배우는 중입니다. 피드백은 언제나 환영이에요!</sub>
-</div>
